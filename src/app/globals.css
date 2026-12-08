@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+:root {
+  --primary-navy: #173B67;
+  --primary-blue: #245A91;
+  --sky-blue: #EAF3FB;
+  --accent-gold: #F2C230;
+  --white: #FFFFFF;
+  --light-gray: #F4F6F8;
+  --text-dark: #263445;
+  --success: #21865B;
+  --warning: #D98B16;
+  --danger: #C43D3D;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--light-gray);
+  color: var(--text-dark);
+  font-family: var(--font-jakarta), system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+*:focus-visible {
+  outline: 2px solid #245A91;
+  outline-offset: 2px;
+}
+
+.lpb-google-pin,
+.lpb-cluster-badge {
+  background: transparent !important;
+  border: none !important;
+}
+
+.leaflet-container {
+  font-family: inherit;
+}
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 12mm;
+  }
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .print-sheet {
+    box-shadow: none !important;
+    border: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    max-width: 100% !important;
+  }
+}
+
